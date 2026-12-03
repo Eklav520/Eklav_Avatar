@@ -80,3 +80,4 @@ scripts/upload_to_hf.py
 *.engine
 *.trt
 *.plan
+weights/
