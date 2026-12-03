@@ -70,3 +70,13 @@ scripts/upload_to_hf.py
 .DS_Store
 *.log
 *.tmp
+
+# Model weights / TensorRT engines - never commit
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+*.trt
+*.plan
